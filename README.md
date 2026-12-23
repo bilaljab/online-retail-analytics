@@ -18,8 +18,8 @@
 ---
 
 ## Business Problem
-A UK-based online retailer needed to understand why 60%+ of customers
-never return after their first purchase, and identify high-value customers
+A UK-based online retailer needed to understand how well it keeps its
+customers, 34% of whom ordered only once, and identify high-value customers
 at risk of churning.
 
 ## Key Findings
@@ -125,7 +125,7 @@ Grouped customers by their first purchase month and tracked how many returned ov
 
 Key techniques: `groupby`, `transform`, `Period` arithmetic, `pivot_table`, `Seaborn heatmap`
 
-**Finding:** 60%+ of customers never return after first purchase.
+**Finding:** 34% of customers (1,493 of 4,338) placed only one order. In most cohorts, about one in five customers bought again in the month after their first purchase.
 
 ![Cohort Heatmap](images/cohort_heatmap.png)
 
