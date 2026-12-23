@@ -44,7 +44,7 @@ online-retail-analysis/
 ├── 02_EDA.ipynb
 ├── 03_cohort_analysis.ipynb
 ├── 04_rfm_analysis.ipynb
-├── 05_etl_to_mysql.ipynb
+├── 05_elt_to_mysql.ipynb
 ├── sql/
 │   └── business_queries.sql
 ├── dashboard/
@@ -152,7 +152,7 @@ Key techniques: `groupby + agg`, `pd.qcut`, `lambda`, `apply`
 ---
 
 ### 05 — ETL Pipeline
-**File:** `05_etl_to_mysql.ipynb`
+**File:** `05_elt_to_mysql.ipynb`
 
 Built an automated pipeline to transfer all cleaned DataFrames into a MySQL database using SQLAlchemy. Credentials managed securely via `.env` file.
 
