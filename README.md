@@ -48,7 +48,7 @@ online-retail-analysis/
 ├── sql/
 │   └── business_queries.sql
 ├── dashboard/
-│   └── retail_dashboard.pbix
+│   └── dashboard.pbix
 ├── images/
 │   ├── dashboard_executive_summary.png
 │   ├── dashboard_customer_analysis.png
@@ -185,7 +185,7 @@ Six business queries covering:
 ---
 
 ## Power BI Dashboard
-**File:** `dashboard/retail_dashboard.pbix`
+**File:** `dashboard/dashboard.pbix`
 
 Three-page interactive dashboard with cross-page navigation buttons and dynamic slicers.
 
@@ -193,7 +193,7 @@ Three-page interactive dashboard with cross-page navigation buttons and dynamic 
 Overview of business performance with KPIs, revenue trends, country breakdown, segment distribution, and key recommendations.
 
 **Page 2 — Customer Analysis**
-Deep dive into customer segments using RFM results — includes scatter chart mapping all 4,338 customers by Recency vs Monetary, and a table of high-value at-risk customers.
+Deep dive into customer segments using RFM results — includes scatter chart mapping all 4,338 customers by Recency vs Monetary, and a table of the highest-spending at-risk or lost customers, before returns.
 
 **Page 3 — Product Analysis**
 Side-by-side comparison of top revenue products vs most returned products, with return rate KPI and country treemap.
