@@ -18,20 +18,20 @@
 ---
 
 ## Business Problem
-A UK-based online retailer needed to understand why 60%+ of customers
-never return after their first purchase, and identify high-value customers
+A UK-based online retailer needed to understand how well it keeps its
+customers, 34% of whom ordered only once, and identify high-value customers
 at risk of churning.
 
 ## Key Findings
 - 💰 **£8.9M** total revenue across 500K+ transactions
-- 👑 **Top 30%** of customers (VIP segment) generate **73%** of revenue
-- ⚠️ **2,150 customers** at risk of churning
-- 📈 **November** is peak month with **+47% MoM** growth
+- 👑 The **VIP segment** (30% of customers) generates **73%** of revenue
+- ⚠️ **2,150 customers** at risk (1,066) or already lapsed (1,084)
+- 📈 **November** is the peak month (£1.16M); the biggest jump is **September, +48% MoM**
 - 🇬🇧 **UK represents 82%** of revenue — high market dependency risk
 
 ## Recommendations
 1. Launch loyalty program targeting VIP segment
-2. Re-engagement campaign for 2,150 at-risk customers
+2. Re-engagement campaign for the 2,150 at-risk and lapsed customers
 3. Prepare inventory & marketing budget for Q4 seasonal peak
 4. Explore EU markets to reduce UK revenue dependency
 
@@ -125,7 +125,7 @@ Grouped customers by their first purchase month and tracked how many returned ov
 
 Key techniques: `groupby`, `transform`, `Period` arithmetic, `pivot_table`, `Seaborn heatmap`
 
-**Finding:** 60%+ of customers never return after first purchase.
+**Finding:** 34% of customers (1,493 of 4,338) placed only one order. In most cohorts, about one in five customers bought again in the month after their first purchase.
 
 ![Cohort Heatmap](images/cohort_heatmap.png)
 
